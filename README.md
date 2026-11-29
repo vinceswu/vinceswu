@@ -52,6 +52,16 @@
   />
 </a>
 
+<br>
+
+<a href="https://fiverr.com/ecnivslabs">
+  <img
+    width="150"
+    src="https://img.shields.io/badge/Fiverr-HIRE_ME-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"
+    alt="Hire me on Fiverr"
+  />
+</a>
+
 </td>
 </tr>
 
